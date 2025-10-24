@@ -1,4 +1,4 @@
-# Hi there, I'm Patience 👋
+# Hi there, I'm Patience Severino 👋
 
 *Data Analyst | Business Analyst | Sales Analyst | Data Scientist*  
 Python · Power BI · SQL · Azure · Tableau
